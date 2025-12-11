@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Байгалийн гамшиг - Үзэгдлүүд</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Байгалийн гамшиг</h1>
+    <p class="tagline">Гамшгийн төрлүүд, мэдээлэл, анхааруулах тайлбарууд — зураг дарж томруулбал дэлгэрэнгүй тайлбар гарна.</p>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Хайх (жиш. газар хөдлөлт, үер...)" aria-label="Search disasters">
+      <select id="filter" aria-label="Filter by type">
+        <option value="all">Бүх төрлүүд</option>
+      </select>
+    </div>
+  </header>
+
+  <main>
+    <section id="gallery" class="gallery" aria-live="polite"></section>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-content" role="document">
+      <button class="modal-close" id="modalClose" aria-label="Хаах (Esc)">✕</button>
+      <figure>
+        <img id="modalImage" src="" alt="">
+        <figcaption id="modalCaption" class="caption"></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <small>Зөвлөмж: Зураг дээрх тайлбар нь гамшгийн төрөл, он сар, байршил болон анхааруулах мэдээллийг агуулна.</small>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
